@@ -1,41 +1,23 @@
-#include "ConflictGraph.h"
-#include <unordered_set>
+#ifndef CONFLICT_GRAPH_H
+#define CONFLICT_GRAPH_H
 
-ConflictGraph::ConflictGraph(const std::vector<Course>& courses)
-    : numCourses(static_cast<int>(courses.size())),
-      conflictMatrix(numCourses, std::vector<bool>(numCourses, false)),
-      adjList(numCourses) {
-    for (int i = 0; i < numCourses; ++i) {
-        std::unordered_set<int> studentsI(courses[i].studentIds.begin(), courses[i].studentIds.end());
-        for (int j = i + 1; j < numCourses; ++j) {
-            bool shared = false;
-            for (int sid : courses[j].studentIds) {
-                if (studentsI.count(sid)) {
-                    shared = true;
-                    break;
-                }
-            }
-            if (shared) {
-                conflictMatrix[i][j] = true;
-                conflictMatrix[j][i] = true;
-                adjList[i].push_back(j);
-                adjList[j].push_back(i);
-            }
-        }
-    }
-}
+#include "Models.h"
+#include <vector>
 
-bool ConflictGraph::hasConflict(int courseA, int courseB) const {
-    if (courseA < 0 || courseA >= numCourses || courseB < 0 || courseB >= numCourses) {
-        return false;
-    }
-    return conflictMatrix[courseA][courseB];
-}
+class ConflictGraph {
+private:
+    int numCourses;
+    std::vector<std::vector<bool>> conflictMatrix;
+    std::vector<std::vector<int>> adjList;
 
-const std::vector<int>& ConflictGraph::getNeighbors(int courseId) const {
-    return adjList[courseId];
-}
+public:
+    ConflictGraph() : numCourses(0) {}
+    explicit ConflictGraph(const std::vector<Course>& courses);
 
-int ConflictGraph::getDegree(int courseId) const {
-    return static_cast<int>(adjList[courseId].size());
-}
+    bool hasConflict(int courseA, int courseB) const;
+    const std::vector<int>& getNeighbors(int courseId) const;
+    int getDegree(int courseId) const;
+    int size() const { return numCourses; }
+};
+
+#endif // CONFLICT_GRAPH_H
