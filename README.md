@@ -5,6 +5,17 @@
 **Topic:** Question 9 — Course Timetable / Exam Scheduling System Using Backtracking  
 **Instructor Collaborator:** `yitulema@gmail.com`
 
+## Group 1 Members
+
+| No | Name | ID Number |
+| :-: | :--- | :--- |
+| 1 | Ermias Gesgis | NSR/310/16 |
+| 2 | Naod Teshale | NSR/752/16 |
+| 3 | Frew Kusso | NSR/383/16 |
+| 4 | Nuhamin Dagne | NCSR/791/16 |
+| 5 | Samrawit Desalegn | NSR/1512/16 |
+| 6 | Haimanot Nigatu | NSR/1334/16 |
+
 ## Build & Run
 
 ### Using CMake
