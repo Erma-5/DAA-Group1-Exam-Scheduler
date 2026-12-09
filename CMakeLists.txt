@@ -9,7 +9,7 @@ src/Heuristics.cpp
 src/Scheduler.cpp
 src/IOHandler.cpp 
 ) 
-add_executable(test_scheduler 
+add_executable(test_scheduler  
 tests/test_scheduler.cpp 
 src/ConflictGraph.cpp 
 src/Heuristics.cpp 
