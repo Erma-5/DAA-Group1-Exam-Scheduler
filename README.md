@@ -3,8 +3,6 @@
 
 **Course:** Design and Analysis of Algorithm (G3 CS) — Arba Minch University (AMiT)  
 **Topic:** Question 9 — Course Timetable / Exam Scheduling System Using Backtracking  
-**Instructor Collaborator:** `yitulema@gmail.com`
-
 ## Group 1 Members
 
 | No | Name | ID Number |
