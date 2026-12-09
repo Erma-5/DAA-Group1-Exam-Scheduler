@@ -6,7 +6,7 @@ include_directories(include)
 add_executable(exam_scheduler 
 src/main.cpp src/ConflictGraph.cpp 
 src/Heuristics.cpp 
-src/Scheduler.cpps
+src/Scheduler.cpp
 src/IOHandler.cpp 
 ) 
 add_executable(test_scheduler 
