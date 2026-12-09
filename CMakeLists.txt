@@ -10,8 +10,8 @@ src/Scheduler.cpps
 src/IOHandler.cpp 
 ) 
 add_executable(test_scheduler 
-tests/test\_scheduler.
-cpp src/ConflictGraph.cpp 
+tests/test_scheduler.cpp 
+src/ConflictGraph.cpp 
 src/Heuristics.cpp 
 src/Scheduler.cpp 
 src/IOHandler.cpp 
